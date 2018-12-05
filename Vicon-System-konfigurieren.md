@@ -1,4 +1,4 @@
-##1.1 Kamerasystem kalibrieren
+## 1.1 Kamerasystem kalibrieren
 
 Um die Kameras neu zu kalibrieren kann sowohl die Tracker- als auch Nexus Software
 genutzt werden. Die folgenden Bilder zeigen eine Beispielkalibration in Nexus, jedoch
