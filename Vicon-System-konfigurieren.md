@@ -45,3 +45,4 @@ markiert und somit ausgewählt werden. Danach sollte der Ursprung richtig gesetz
 sein.
 6. Wenn alle Schritte erfolgreich ausgeführt wurden, ist das System erfolgreich
 kalibriert.
+![Abbildung1](/image.BEHATZ.png "Abbildung 1: Nexus Oberfläche")
