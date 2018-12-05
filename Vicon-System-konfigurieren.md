@@ -46,4 +46,5 @@ sein.
 6. Wenn alle Schritte erfolgreich ausgeführt wurden, ist das System erfolgreich
 kalibriert.
 ![Abbildung1](https://github.com/pPatrickK/GuideBook/blob/master/image.BEHATZ.png) *Abbildung1: Nexus Overfläche*
+
 ![Abbildung2](https://github.com/pPatrickK/GuideBook/blob/master/image.FJMNTZ.png) *Abbildung2: Kalibrierungsstäbe*
