@@ -44,7 +44,7 @@ gedrückt wurde im Hauptfenster in derselben Reihenfolge wie sie gelegt wurden,
 markiert und somit ausgewählt werden. Danach sollte der Ursprung richtig gesetzt
 sein.
 6. Wenn alle Schritte erfolgreich ausgeführt wurden, ist das System erfolgreich
-kalibriert.
+kalibriert.<br>
 ![Abbildung1](https://github.com/pPatrickK/GuideBook/blob/master/image.BEHATZ.png) *Abbildung1: Nexus Overfläche*
 
 ![Abbildung2](https://github.com/pPatrickK/GuideBook/blob/master/image.FJMNTZ.png) *Abbildung2: Kalibrierungsstäbe*
