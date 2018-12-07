@@ -48,3 +48,5 @@ kalibriert.
 ![Abbildung1](https://github.com/pPatrickK/GuideBook/blob/master/image.BEHATZ.png) *Abbildung1: Nexus Overfläche*
 
 ![Abbildung2](https://github.com/pPatrickK/GuideBook/blob/master/image.FJMNTZ.png) *Abbildung2: Kalibrierungsstäbe*
+
+## 1.2 Neues Objekt einlernen
