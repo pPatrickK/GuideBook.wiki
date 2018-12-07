@@ -50,3 +50,4 @@ kalibriert.
 ![Abbildung2](https://github.com/pPatrickK/GuideBook/blob/master/image.FJMNTZ.png) *Abbildung2: Kalibrierungsstäbe*
 
 ## 1.2 Neues Objekt einlernen
+## 1.3 Best Practices
