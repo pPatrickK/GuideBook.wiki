@@ -7,4 +7,4 @@ Das geht wie folgt:
    git clone --recurse-submodules https://github.com/pPatrickK/crazyswarm
    . build.sh
    atom .
-***Wichtig: `. build.sh` kompiliert den Code und muss daher immer ausgeführt werden, wenn in einem C-file etwas geändert wurde.
+***Wichtig: `. build.sh` kompiliert den Code und muss daher immer ausgeführt werden, wenn in einem C-file etwas geändert wurde.***
