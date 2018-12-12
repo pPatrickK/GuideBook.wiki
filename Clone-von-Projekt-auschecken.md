@@ -1,5 +1,5 @@
-Damit für versuche kein lauffähiges Projekt zerstört wird, macht es Sinn für jeden Mitarbeiter des Projekts einen eigenen Ordner anzulegen.
-Dabei geht man wie folgt vor:
+Damit für Versuche kein lauffähiges Projekt zerstört wird, macht es Sinn für jeden Mitarbeiter des Projekts einen eigenen Ordner anzulegen.
+Das geht wie folgt:
 1. den Ordner Dokumente öffnen
 2. in dem Ordner ein neues Terminal öffnen (im Ordner Rechtsklick "In Terminal öffnen")
 3. ```shell
@@ -7,3 +7,4 @@ Dabei geht man wie folgt vor:
    git clone --recurse-submodules https://github.com/pPatrickK/crazyswarm
    . build.sh
    atom .
+***Wichtig: `. build.sh` kompiliert den Code und muss daher immer ausgeführt werden, wenn in einem C-file etwas geändert wurde.
