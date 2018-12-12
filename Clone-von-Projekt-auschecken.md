@@ -3,7 +3,7 @@ Dabei geht man wie folgt vor:
 1. den Ordner Dokumente öffnen
 2. in dem Ordner ein neues Terminal öffnen (im Ordner Rechtsklick "In Terminal öffnen")
 3. ```shell
-   mkdir crazyswarm<Name>```
+   mkdir crazyswarm<Name>
 4. ```shell
    git clone --recurse-submodules https://github.com/pPatrickK/crazyswarm```
 5. ```shell
