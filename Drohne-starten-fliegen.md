@@ -23,18 +23,18 @@ Befehle:
 Drohne fliegt dann zu der jeweils gesetzten höhe
 
 Werte ändern:
-Ziffernblock:
-	\<8\> erhöht die Höhe um 10cm
-	\<2\> senkt die Höhe um 10cm
-	\<4\> ändert die horizontalen Parameter um 10cm oder 50cm nach links
-	\<6\> ändert die horizontalen Parameter um 10cm oder 50cm nach rechts
-	\<+\> erhöht die MovingTime (Zeit, in der die Drohne 1m zurück legt)
-	\<-\> verringert die MovingTime
+Ziffernblock: <br>
+	\<8\> erhöht die Höhe um 10cm <br>
+	\<2\> senkt die Höhe um 10cm <br>
+	\<4\> ändert die horizontalen Parameter um 10cm oder 50cm nach links <br>
+	\<6\> ändert die horizontalen Parameter um 10cm oder 50cm nach rechts <br>
+	\<+\> erhöht die MovingTime (Zeit, in der die Drohne 1m zurück legt) <br>
+	\<-\> verringert die MovingTime <br>
 
 Pfeiltasten:
- 	Bewegung in Y- und X-Richtung 
-	hoch/runter für Y-Richtung
-	links/rechts für X-Richtung
+ 	Bewegung in Y- und X-Richtung <br>
+	hoch/runter für Y-Richtung <br>
+	links/rechts für X-Richtung <br>
 
 ***!!!Achtung!!! einmal dücken heißt, die Drohne bewegt sich einmal in die Richtung für das vorgegebene Intervall. Wenn also öfter gedrückt wird, fliegt die Drohne die addierte Distanz in die vorgegebene Richtung***
 
