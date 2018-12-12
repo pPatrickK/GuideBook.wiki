@@ -5,5 +5,5 @@ Dabei geht man wie folgt vor:
 3. ```shell
    mkdir crazyswarm<Name>
    git clone --recurse-submodules https://github.com/pPatrickK/crazyswarm
-   . build.sh (dient zum kompilieren des Codes. Immer ausführen, wenn ein C-File geändert wurde)
+   . build.sh
    atom .
