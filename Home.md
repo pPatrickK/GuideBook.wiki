@@ -1,8 +1,8 @@
 Welcome to the GuideBook wiki!
 
 # Inhaltsverzeichnis
-1. [Clone von Projekt auschecken](https://github.com/pPatrickK/GuideBook/wiki/Clone-von-Projekt-auschecken)
-2. [Weiterführende Literatur](https://github.com/pPatrickK/GuideBook/wiki/Weiterf%C3%BChrende-Literatur)<br>
+1. [Weiterführende Literatur](https://github.com/pPatrickK/GuideBook/wiki/Weiterf%C3%BChrende-Literatur)<br>
+2. [Clone von Projekt auschecken](https://github.com/pPatrickK/GuideBook/wiki/Clone-von-Projekt-auschecken)
 3. [Vicon System konfigurieren](https://github.com/pPatrickK/GuideBook/wiki/Vicon-System-konfigurieren)<br>
 3.1 [Kamerasystem kalibrieren](https://github.com/pPatrickK/GuideBook/wiki/Vicon-System-konfigurieren)<br>
 3.2 [Neue Objekte einlernen](https://github.com/pPatrickK/GuideBook/wiki/Vicon-System-konfigurieren)<br>
