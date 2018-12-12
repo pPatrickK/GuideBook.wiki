@@ -10,26 +10,26 @@ im zweiten Terminal:
 chooser wieder schließen
 
 Dann im ersten Terminal:
-1. `. start_server_uncontrolled.sh` (Drohne muss zu diesem Zeitpunkt bereits an sein und auf dem Vicon Rechner mit Vicon bereits getrackt sein. Drohne muss sich an der für sie vorgesehenen Ursprungsposition befinden. Die Position kann unter /crazyswarm/ros_ws/src/crazyswarm/launch/allCrazyflies.yaml nachgeguckt werden)
+1. `. start_server_uncontrolled.sh` _(Drohne muss zu diesem Zeitpunkt bereits an sein und auf dem Vicon Rechner mit Vicon bereits getrackt sein. Drohne muss sich an der für sie vorgesehenen Ursprungsposition befinden. Die Position kann unter /crazyswarm/ros_ws/src/crazyswarm/launch/allCrazyflies.yaml nachgeguckt werden)_
 
 Controller starten, um Drohne manuell zu fliegen:
 im zweiten Terminal
 1. `python Controller.py`
 Fenster öffnet sich. In das Fenster reinklicken
 Befehle:
-<s> für starten 
-<l> für landen
+\<s\> für starten 
+\<l\> für landen
 
 Drohne fliegt dann zu der jeweils gesetzten höhe
 
 Werte ändern:
 Ziffernblock:
-	<8> erhöht die Höhe um 10cm
-	<2> senkt die Höhe um 10cm
-	<4> ändert die horizontalen Parameter um 10cm oder 50cm nach links
-	<6> ändert die horizontalen Parameter um 10cm oder 50cm nach rechts
-	<+> erhöht die MovingTime (Zeit, in der die Drohne 1m zurück legt)
-	<-> verringert die MovingTime
+	\<8\> erhöht die Höhe um 10cm
+	\<2\> senkt die Höhe um 10cm
+	\<4\> ändert die horizontalen Parameter um 10cm oder 50cm nach links
+	\<6\> ändert die horizontalen Parameter um 10cm oder 50cm nach rechts
+	\<+\> erhöht die MovingTime (Zeit, in der die Drohne 1m zurück legt)
+	\<-\> verringert die MovingTime
 
 Pfeiltasten:
  	Bewegung in Y- und X-Richtung 
@@ -39,7 +39,7 @@ Pfeiltasten:
 ***!!!Achtung!!! einmal dücken heißt, die Drohne bewegt sich einmal in die Richtung für das vorgegebene Intervall. Wenn also öfter gedrückt wird, fliegt die Drohne die addierte Distanz in die vorgegebene Richtung***
 
 
-***!!!Fenster nach der Benutzung mit <ESC> schließen, da die Werte sonst erhalten bleiben und beim nächsten Programmstart die Drohne sofort versucht die angegebene Position anzufliegen.***
+***!!!Fenster nach der Benutzung mit \<ESC\> schließen, da die Werte sonst erhalten bleiben und beim nächsten Programmstart die Drohne sofort versucht die angegebene Position anzufliegen.***
 
 Erfahrungswerte:
 max. ca. 1,5s/m
