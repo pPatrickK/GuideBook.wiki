@@ -2,7 +2,7 @@
 2. ein Terminal in dem Ordner öffnen (rechtsklick in den Ordner "In terminal öffnen")
 3. cd crazyswarm/
 4. . setup.sh
-5. <strg>+<shift>+t (öffnet neuen Tab im Terminal) und Tabs am besten trennen, also zwei Fenster daraus machen. Das erste ist dafür da, um immer den Server zu starten - wie gerade getan - und das zweite für Interaktionen.
+5. '<strg>'+<shift>+t (öffnet neuen Tab im Terminal) und Tabs am besten trennen, also zwei Fenster daraus machen. Das erste ist dafür da, um immer den Server zu starten - wie gerade getan - und das zweite für Interaktionen.
 
 im zweiten Terminal:
 1. . jump_to_scripts.sh
