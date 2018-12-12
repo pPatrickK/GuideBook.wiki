@@ -6,4 +6,4 @@ Dabei geht man wie folgt vor:
    mkdir crazyswarm<Name>
    git clone --recurse-submodules https://github.com/pPatrickK/crazyswarm
    . build.sh (dient zum kompilieren des Codes. Immer ausführen, wenn ein C-File geändert wurde)
-   atom .```
+   atom .
