@@ -1,4 +1,4 @@
-1. in den eigenen Ordner gehen crazyswarm<Name>
+1. in den eigenen Ordner gehen crazyswarm/<Name/>
 2. ein Terminal in dem Ordner öffnen (rechtsklick in den Ordner "In terminal öffnen")
 3. `cd crazyswarm/`
 4. `. setup.sh`
