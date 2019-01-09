@@ -59,7 +59,14 @@ kalibriert.
 6. Das Objekt nun links im Verzeichnis auswählen und darunter auf *SHOW ADVANCED* klicken. [Bild einfügen].
 7. Bei *Global Rotation* den kleinen Pfeil auswählen und *Set to Default* betätigen.
 8. Bei *Global Position* die ersten Beiden Felder *(X-/Y-Werte)* auf Null setzen.
-9. Am Schluss noch speichern *(\<STRG\>+\<\s>)*
+9. Am Schluss noch speichern *(\<STRG\>+\<s\>)*
+
+Als nächstes muss das neu erzeugte Objekt noch in den Vicon-Ordner kopiert werden, damit Vicon Nexus dieses ebenfalls besitzt.
+1. Zum Vicon-Ordner navigieren '/Dokumente/Vicon/Tracker3.x'
+2. Das neu erzeugte Objekt in dem Ordner suchen und von dort in den Ordner '/Dokumente/Quadcopter' kopieren.
+
+Danach Tracker wieder schließen und Nexus wieder starten
+
 
 
 
