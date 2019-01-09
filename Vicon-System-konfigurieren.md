@@ -62,10 +62,10 @@ kalibriert.
 9. Am Schluss noch speichern *(\<STRG\>+\<s\>)*
 
 Als nächstes muss das neu erzeugte Objekt noch in den Vicon-Ordner kopiert werden, damit Vicon Nexus dieses ebenfalls besitzt.
-1. Zum Vicon-Ordner navigieren '/Dokumente/Vicon/Tracker3.x'
-2. Das neu erzeugte Objekt in dem Ordner suchen und von dort in den Ordner '/Dokumente/Quadcopter' kopieren.
+1. Zum Vicon-Ordner navigieren `/Dokumente/Vicon/Tracker3.x`
+2. Das neu erzeugte Objekt in dem Ordner suchen und von dort in den Ordner `/Dokumente/Quadcopter` kopieren.
 
-Danach Tracker schließen und Nexus wieder starten und dort zu der richtigen Session navigieren 'Quadcopters/all/Quadcopter'. Nun können die gewünschten Objekte, wie gewohnt Links im Verzeichnis ausgewählt werden.
+Danach Tracker schließen und Nexus wieder starten und dort zu der richtigen Session navigieren `Quadcopters/all/Quadcopter`. Nun können die gewünschten Objekte, wie gewohnt Links im Verzeichnis ausgewählt werden.
 
 
 
