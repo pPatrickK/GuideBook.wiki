@@ -51,4 +51,11 @@ kalibriert.
 ![Abbildung2](https://github.com/pPatrickK/GuideBook/blob/master/image.FJMNTZ.png) *Abbildung2: Kalibrierungsstäbe*
 
 ## 1.2 Neues Objekt einlernen
+1. Zunächst Vicon Nexus schließen und dann Vicon Tracker öffnen *(das Einlernen mit Vicon Tracker ist wesentlicher einfacher, als mit Vicon Nexus)*
+2. Die Drohne in den Ursprung legen *(genau ausrichten)*, wenn dies nicht schon getan wurde.
+3. Die Drohne im Fenster markieren: dazu /<ALT/> gedrückt halten und dann mit der Maus *(linke Maustaste gedrückt halten)* eine Box um alle Tracker der Drohne ziehen.
+4. Dann den Namen der neuen Drohne links im Textfeld, unten bei *Create Object*, eintragen.
+
+
+
 ## 1.3 Best Practices
