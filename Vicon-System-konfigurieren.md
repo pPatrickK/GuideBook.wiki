@@ -65,7 +65,7 @@ Als nächstes muss das neu erzeugte Objekt noch in den Vicon-Ordner kopiert werd
 1. Zum Vicon-Ordner navigieren '/Dokumente/Vicon/Tracker3.x'
 2. Das neu erzeugte Objekt in dem Ordner suchen und von dort in den Ordner '/Dokumente/Quadcopter' kopieren.
 
-Danach Tracker wieder schließen und Nexus wieder starten
+Danach Tracker schließen und Nexus wieder starten und dort zu der richtigen Session navigieren 'Quadcopters/all/Quadcopter'. Nun können die gewünschten Objekte, wie gewohnt Links im Verzeichnis ausgewählt werden.
 
 
 
