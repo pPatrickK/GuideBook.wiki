@@ -55,7 +55,11 @@ kalibriert.
 2. Die Drohne in den Ursprung legen *(genau ausrichten)*, wenn dies nicht schon getan wurde.
 3. Die Drohne im Fenster markieren: dazu \<ALT\> gedrückt halten und dann mit der Maus *(linke Maustaste gedrückt halten)* eine Box um alle Tracker der Drohne ziehen.
 4. Dann den Namen der neuen Drohne links im Textfeld, unten bei *Create Object*, eintragen. *(Lässt sich das Objekt nicht erzeugen, exisitert es bereits und muss zunächst gelöscht werden. Dazu Links in dem Verzeichnis nach dem Objekt suchen, Rechtsklick und *Delete Object*)*.
-5. Das Objekt sollte nun wie folgt aussehen [[[Bild einfügen, von Object mit Verbinungslinienen]]]. Nun in dem Fenster irgendwo hinklicken *(nicht auf das Objekt. Das Objekt soll den Fokus verlieren)* und dann \<LEERTASTE\> drücken.
+5. Das Objekt sollte nun wie folgt aussehen [Bild einfügen, von Object mit Verbinungslinienen]. Nun in dem Fenster irgendwo hinklicken *(nicht auf das Objekt. Das Objekt soll den Fokus verlieren)* und dann \<LEERTASTE\> drücken.
+6. Das Objekt nun links im Verzeichnis auswählen und darunter auf *SHOW ADVANCED* klicken. [Bild einfügen].
+7. Bei *Global Rotation* den kleinen Pfeil auswählen und *Set to Default* betätigen.
+8. Bei *Global Position* die ersten Beiden Felder *(X-/Y-Werte)* auf Null setzen.
+9. Am Schluss noch speichern *(\<STRG\>+\<\s>)*
 
 
 
