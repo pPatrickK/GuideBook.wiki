@@ -14,12 +14,20 @@ Den Pfad findest du im git unter `Clone or Download` und kannst diesen einfach k
 # add & commit
 Wenn Änderungen am Code oder anderen Dateien vorgenommmen wurden, müssen diese früher oder später wieder in das ursprüngliche Repository hochgeladen werden. Dazu dienen die Befehle `add` und `commit`.
 ```shell
-add <Dateiname>
+git add <Dateiname>
 ```
 oder
 ```shell
-add *
+git add *
 ```
 *`add *` fügt alle Änderungen hinzu, während `add <Dateiname>` nur die Änderungen der angegebenen Datei hinzufügt.*
+Mit `commit` werden 
+
+
+
+
+
+
+
 # Die wichtigsten Befehle:
 eingebaute git-GUI: ```gitk``` ins Terminal eingeben.
