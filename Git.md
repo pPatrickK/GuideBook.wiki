@@ -7,7 +7,7 @@ Wenn ein neues Projekt gestartet wird, muss das Repository vom git zunächst gek
 ```
 git clone /pfad/zum/repository
 ```
-Den Pfad findest du im git unter `Clone or Download` und kannst diesen einfach kopieren.
+Den Pfad findest du im git unter `Clone or Download` und kannst diesen einfach kopieren.<br>
 ![Abbildung1](https://github.com/pPatrickK/GuideBook/blob/master/gitScreenshot.png) *Abbildung1: Repository-Pfad vom Git kopieren*
 # Die wichtigsten Befehle:
 eingebaute git-GUI: ```gitk``` ins Terminal eingeben.
