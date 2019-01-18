@@ -5,7 +5,7 @@ Wenn ein neues Projekt gestartet wird, muss das Repository vom git zunächst gek
 1. Terminal in dem Ordner öffnen, in den das Projekt geklont werden soll.
 2. Im Terminal folgenden Befehl eingeben:
 ```
-git clone /pfad/zum/repository
+git clone --recurse-submodules /pfad/zum/repository
 ```
 Den Pfad findest du im git unter `Clone or Download` und kannst diesen einfach kopieren.<br>
 
