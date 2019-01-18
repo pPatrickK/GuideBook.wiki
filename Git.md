@@ -1,3 +1,4 @@
+<span style="color:red">some **This is Red Bold.** text</span>
 <span style="color:red"> ***!!!Ist noch in Arbeit und es wird noch nicht für die Richtigkeit garantiert!!!*** </span>
 
 
