@@ -20,6 +20,6 @@ oder
 ```shell
 add *
 ```
-*`add *` fügt alle Änderungen hinzu, während `add <Dateiname>` nur die Änderungen der angegebenen Datei hinzufügt.
+*`add *` fügt alle Änderungen hinzu, während `add <Dateiname>` nur die Änderungen der angegebenen Datei hinzufügt.*
 # Die wichtigsten Befehle:
 eingebaute git-GUI: ```gitk``` ins Terminal eingeben.
