@@ -1,5 +1,8 @@
 ## 1.1 Kamerasystem kalibrieren
 
+# Active Wand V2
+Input: 3,6V 3A
+
 Um die Kameras neu zu kalibrieren kann sowohl die Tracker- als auch Nexus Software
 genutzt werden. Die folgenden Bilder zeigen eine Beispielkalibration in Nexus, jedoch
 laufen diese Schritte in Tracker analog ab.
