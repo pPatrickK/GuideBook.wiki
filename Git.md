@@ -1,3 +1,28 @@
+# Git klonen/Repository auschecken
+Wenn ein neues Projekt gestartet wird, muss das Repository von Git zunächst geklont werden. *(Das ist nur beim aller ersten mal nötig)* <br>
+Dazu geht man wie folgt vor:
+1. Terminal in dem Ordner öffnen, in den das Projekt geklont werden soll.
+2. Im Terminal folgenden Befehl eingeben:
+```shell
+git clone --recurse-submodules /pfad/zum/repository
+```
+Beispiel für das Projekt Crazyswarm:
+```shell
+git clone --recurse-submodules https://github.com/pPatrickK/crazyswarm.git
+```
+Den Pfad findest du im gewünschten Git-Projekt unter `Clone or Download` und kannst diesen einfach kopieren.<br>
+
+
+***BILD EINFÜGEN***
+
+
+<br>
+Danach wird mit `cd crazyswarm` in den Ordner gewechselt, der den gewünschten Git-Klone enthält.<br>
+Mit `atom .` kann nun Atom in dem Pfad geöffnet werden und alle weitern Schritte in Atom selbst angewendet werden.<br>
+
+
+
+
 ***!!!Ist noch in Arbeit und es wird noch nicht für die Richtigkeit garantiert!!!***
 
 
