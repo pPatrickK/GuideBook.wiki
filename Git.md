@@ -22,7 +22,21 @@ atom .
 ```
 Alle weiteren Schritte (git pull, push, add, fetch, etc.) werden in Atom selbst angewendet.<br>
 
+# Neuen Branch anlegen
+## Im Terminal
+Zunächst wird wieder über das terminal in den gewünschten Ordner gewechselt (oder in dem gewünschten Ordner ein Terminal gestartet).
+Um nun einen neuen Branch anzulegen und zu diesem zu wechseln wird folgender Befehl eingegeben:
+```shell
+git checkout -b <Name des Branches>
+```
+Danach kann wieder Atom gestartet werden:
+```shell
+atom .
+```
+und unten rechts in Atom sollte nun der Branch mit dem gewünschten Namen stehen.
 
+***Bild einfügen***
+## In Atom
 
 
 ***!!!Ist noch in Arbeit und es wird noch nicht für die Richtigkeit garantiert!!!***
