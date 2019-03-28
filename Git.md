@@ -37,6 +37,21 @@ und unten rechts in Atom sollte nun der Branch mit dem gewünschten Namen stehen
 
 ***Bild einfügen***
 ## In Atom
+Um in Atom einen Branch anzulegen geht man, wie in der folgenden Abbildung gezeigt, vor:
+![Branch anlegen in Atom](https://github.com/pPatrickK/GuideBook/blob/master/BranchAnlegenAtom.png)
+*Einen Branch in Atom anlegen*
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 ***!!!Ist noch in Arbeit und es wird noch nicht für die Richtigkeit garantiert!!!***
