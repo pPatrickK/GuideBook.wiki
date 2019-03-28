@@ -16,7 +16,6 @@ Den Pfad findest du im gewünschten Git-Projekt unter `Clone or Download` und ka
 ***BILD EINFÜGEN***
 
 
-<br>
 Danach wird *crazyswarm* in den Ordner gewechselt, der den gewünschten Git-Klone enthält, und Atom in dem Pfad geöffnet:
 ```shell
 cd crazyswarm
