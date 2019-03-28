@@ -12,8 +12,7 @@ git clone --recurse-submodules https://github.com/pPatrickK/crazyswarm.git
 ```
 Den Pfad findest du im gewünschten Git-Projekt unter `Clone or Download` und kannst diesen einfach kopieren.<br>
 
-
-***BILD EINFÜGEN***
+![Pfad vom Git klonen](GitPfadClone.png)
 
 
 Danach wird in den *crazyswarm* Ordner gewechselt, der den gewünschten Git-Klone enthält, und Atom in dem Pfad geöffnet:
