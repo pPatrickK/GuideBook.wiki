@@ -33,7 +33,7 @@ Danach kann wieder Atom gestartet werden:
 ```shell
 atom .
 ```
-und unten rechts in Atom sollte nun der Branch mit dem gewünschten Namen stehen. *Siehe [Abbildung][Branch anlegen in Atom]*<br>
+und unten rechts in Atom sollte nun der Branch mit dem gewünschten Namen stehen. Siehe [Abbildung][Branch anlegen in Atom].<br>
 ## In Atom
 Um in Atom einen Branch anzulegen geht man, wie in der folgenden Abbildung gezeigt, vor:
 ![Branch anlegen in Atom](https://github.com/pPatrickK/GuideBook/blob/master/BranchAnlegenAtom.png)
