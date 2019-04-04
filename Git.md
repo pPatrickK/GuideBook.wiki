@@ -50,7 +50,7 @@ Um in Atom einen Branch anzulegen geht man, wie in der folgenden Abbildung gezei
 
 # add und commit von Änderungen
 ## add
-Wurden Änderungen am Programmcode vorgenommen, sollten diese in Regelmäßigen Abständen auch ins Git geladen werden.
+Wurden Änderungen am Programmcode vorgenommen, sollten diese in Regelmäßigen Abständen auch ins Git geladen werden *(spätestens am Ende eines jeden Arbeitstages)*. Dazu müssen diese zunächst geaddet und commited werden:
 
 
 
