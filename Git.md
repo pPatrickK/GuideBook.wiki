@@ -48,7 +48,9 @@ Um in Atom einen Branch anzulegen geht man, wie in der folgenden Abbildung gezei
 ![Branch anlegen in Atom](https://github.com/pPatrickK/GuideBook/blob/master/BranchAnlegenAtom.png)
 *Einen Branch in Atom anlegen*
 
-
+# add und commit von Änderungen
+## add
+Wurden Änderungen am Programmcode vorgenommen, sollten diese in Regelmäßigen Abständen auch ins Git geladen werden.
 
 
 
