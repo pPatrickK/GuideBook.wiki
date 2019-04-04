@@ -49,8 +49,12 @@ Um in Atom einen Branch anzulegen geht man, wie in der folgenden Abbildung gezei
 *Einen Branch in Atom anlegen*
 
 # add und commit von Änderungen
-## add
 Wurden Änderungen am Programmcode vorgenommen, sollten diese in Regelmäßigen Abständen auch ins Git geladen werden *(spätestens am Ende eines jeden Arbeitstages)*. Dazu müssen diese zunächst geaddet und commited werden:
+
+![Add and Commit](https://github.com/pPatrickK/GuideBook/blob/master/GitAddCommit.png)
+*Add und Commit von geänderten Daten*<br><br>
+
+Links oben in der Abbildung sind die geänderten Dateien zu sehen. Diese können einzeln ausgewählt werden und mit <ENTER>  einzeln in die `staged Changes` Ebene gebracht oder durch klicken auf den Button `Stage All` alle Änderungen auf einmal geaddet werden *(es werden all die Dateien ausgewählt die zu diesem Zeitpunkt geaddet, commited und gepusht werden sollen)*. In der rechten Abbildung ist zu erkennen, dass zwei der drei Dateien geaddet und mit dem Kommentar  "Testcommit" versehen wurden *(der Kommentar gibt Info darüber, welche Änderungen vorgenommen wurden und sollte sinnvollen Text enthalten)*. Durch betätigen des darunter ligenen Buttons werden die Änderungen commited und können danach ins git gepusht werden.
 
 
 
