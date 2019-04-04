@@ -56,7 +56,7 @@ Links oben in der Abbildung sind die geänderten Dateien zu sehen. Diese können
 
 # push, pull, fetch
 Nun sind die Änderungen also bereit für den upload. Dazu klickt man auf `Push` Button, wie in der nächsten Abbildung gezeigt *(dieser befindet sich unten rechts in Atom)*:
-![PushPullFetch](https://github.com/pPatrickK/GuideBook/blob/master/GitPushPullFetch.png)
+![PushPullFetch](https://github.com/pPatrickK/GuideBook/blob/master/GitPushPullFetch.png)<br>
 *Push der Änderungen*<br><br>
 Je nachdem, welcher Status gerade vorliegt, steht dort:
 - Push        *(Die geänderten Daten werden ins Git geladen)*  
@@ -69,7 +69,7 @@ Die jeweil anderen Status können durch einen Rechtsklick auf den Button angezei
 
 # Links zu Tutorials 
 
-[Tutorial zum durchlesen](https://rogerdudler.github.io/git-guide/index.de.html)
+[Tutorial zum durchlesen](https://rogerdudler.github.io/git-guide/index.de.html)<br>
 [Tutorial zum selber ausprobieren](https://learngitbranching.js.org/)
 
 
