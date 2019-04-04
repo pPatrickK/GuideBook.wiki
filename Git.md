@@ -1,5 +1,3 @@
-***!!!Ist noch in Arbeit und es wird noch nicht für die Richtigkeit garantiert!!!***
-
 # Git klonen/Repository auschecken
 Wenn ein neues Projekt gestartet wird, muss das Repository von Git zunächst geklont werden. *(Das ist nur beim aller ersten mal nötig)* <br>
 Dazu geht man wie folgt vor:
@@ -61,31 +59,18 @@ Nun sind die Änderungen also bereit für den upload. Dazu klickt man auf `Push`
 ![PushPullFetch](https://github.com/pPatrickK/GuideBook/blob/master/GitPushPullFetch.png)
 *Push der Änderungen*<br><br>
 Je nachdem, welcher Status gerade vorliegt, steht dort:
-- Push        (Die geänderten Daten werden ins Git geladen)  
-- Pull        (Die lokale Version wird aktualisiert, auf die Verion aus dem Git)
-- Fetch       (Die lokale Version wird aktualisiert, auf die Version aus dem Git, solange keine Merge-Fehler vorliegen)
+- Push        *(Die geänderten Daten werden ins Git geladen)*  
+- Pull        *(Die lokale Version wird aktualisiert, auf die Verion aus dem Git)*
+- Fetch       *(Die lokale Version wird aktualisiert, auf die Version aus dem Git, solange keine Merge-Fehler vorliegen)*
 - Force Push  
 
 Die jeweil anderen Status können durch einen Rechtsklick auf den Button angezeigt werden.
 
 
-
-
-
-
-
-
-
-
-
-
 # Links zu Tutorials 
 
-[Tutorial für git](https://rogerdudler.github.io/git-guide/index.de.html)
-
-
-
-
+[Tutorial zum durchlesen](https://rogerdudler.github.io/git-guide/index.de.html)
+[Tutorial zum selber ausprobieren](https://learngitbranching.js.org/)
 
 
 
