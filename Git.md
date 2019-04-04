@@ -1,3 +1,5 @@
+***!!! Atom erkennt Submodule nicht als Repository => Ergänzung hinzufügen, alle Befehle im Terminal ausführen!!!***
+
 # Git klonen/Repository auschecken
 Wenn ein neues Projekt gestartet wird, muss das Repository von Git zunächst geklont werden. *(Das ist nur beim aller ersten mal nötig)* <br>
 Dazu geht man wie folgt vor:
