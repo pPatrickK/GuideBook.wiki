@@ -29,6 +29,12 @@ Um nun einen neuen Branch anzulegen und zu diesem zu wechseln wird folgender Bef
 ```shell
 git checkout -b <Name des Branches>
 ```
+Ist der Branch bereits vorhanden und soll nur ausgecheckt werden, werden folgende Befehle eingegeben:
+```shell
+git fetch
+git checkout <Name des Branches>
+```
+(Die Namen der schon vorhandenen Branches können im Git Repository unter `branches` eingesehen werden.)<br>
 Danach kann wieder Atom gestartet werden:
 ```shell
 atom .
