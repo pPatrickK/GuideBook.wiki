@@ -22,7 +22,7 @@ atom .
 ```
 Alle weiteren Schritte (git pull, push, add, fetch, etc.) werden in Atom selbst angewendet.<br>
 
-# Neuen Branch anlegen
+# Neuen Branch anlegen/ bereits vorhandenen Branch auschecken
 ## Im Terminal
 Zunächst wird wieder über das terminal in den gewünschten Ordner gewechselt (oder in dem gewünschten Ordner ein Terminal gestartet).
 Um nun einen neuen Branch anzulegen und zu diesem zu wechseln wird folgender Befehl eingegeben:
@@ -34,7 +34,7 @@ Ist der Branch bereits vorhanden und soll nur ausgecheckt werden, werden folgend
 git fetch
 git checkout <Name des Branches>
 ```
-(Die Namen der schon vorhandenen Branches können im Git Repository unter `branches` eingesehen werden.)<br>
+*(Die Namen der schon vorhandenen Branches können im Git Repository unter `branches` eingesehen werden.)*<br><br>
 Danach kann wieder Atom gestartet werden:
 ```shell
 atom .
