@@ -61,10 +61,11 @@ Nun sind die Änderungen also bereit für den upload. Dazu klickt man auf `Push`
 ![PushPullFetch](https://github.com/pPatrickK/GuideBook/blob/master/GitPushPullFetch.png)
 *Push der Änderungen*<br><br>
 Je nachdem, welcher Status gerade vorliegt, steht dort:
-- Push
-- Pull
-- Fetch
-- Force Push
+- Push        (Die geänderten Daten werden ins Git geladen)  
+- Pull        (Die lokale Version wird aktualisiert, auf die Verion aus dem Git)
+- Fetch       (Die lokale Version wird aktualisiert, auf die Version aus dem Git, solange keine Merge-Fehler vorliegen)
+- Force Push  
+
 Die jeweil anderen Status können durch einen Rechtsklick auf den Button angezeigt werden.
 
 
