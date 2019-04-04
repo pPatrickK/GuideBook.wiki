@@ -56,6 +56,17 @@ Wurden Änderungen am Programmcode vorgenommen, sollten diese in Regelmäßigen 
 
 Links oben in der Abbildung sind die geänderten Dateien zu sehen. Diese können einzeln ausgewählt werden und mit <ENTER>  einzeln in die `staged Changes` Ebene gebracht oder durch klicken auf den Button `Stage All` alle Änderungen auf einmal geaddet werden *(es werden all die Dateien ausgewählt die zu diesem Zeitpunkt geaddet, commited und gepusht werden sollen)*. In der rechten Abbildung ist zu erkennen, dass zwei der drei Dateien geaddet und mit dem Kommentar  "Testcommit" versehen wurden *(der Kommentar gibt Info darüber, welche Änderungen vorgenommen wurden und sollte sinnvollen Text enthalten)*. Durch betätigen des darunter ligenen Buttons werden die Änderungen commited und können danach ins git gepusht werden.
 
+# push, pull, fetch
+Nun sind die Änderungen also bereit für den upload. Dazu klickt man auf `Push` Button, wie in der nächsten Abbildung gezeigt *(dieser befindet sich unten rechts in Atom)*:
+![PushPullFetch](https://github.com/pPatrickK/GuideBook/blob/master/GitPushPullFetch.png)
+*Push der Änderungen*<br><br>
+Je nachdem, welcher Status gerade vorliegt, steht dort:
+- Push
+- Pull
+- Fetch
+- Force Push
+Die jeweil anderen Status können durch einen Rechtsklick auf den Button angezeigt werden.
+
 
 
 
