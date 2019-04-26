@@ -8,4 +8,7 @@ Das geht wie folgt:
    cd crazyswarm
    . build.sh
    atom .
+
+Zusätzlich muss noch der `vicon_sdk` Ordner vom Desktop in folgenden Pfad kopiert werden:
+`~/crazyswarm/row_ws/src/externalDependencies/libmotioncapture/externalDependencies`
 ***Wichtig: `. build.sh` kompiliert den Code und muss daher immer ausgeführt werden, wenn in einem C-file etwas geändert wurde.***
