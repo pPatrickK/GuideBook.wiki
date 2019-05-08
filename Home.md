@@ -12,6 +12,7 @@ Welcome to the GuideBook wiki!
 5. [LOG-Daten aufzeichnen](https://github.com/pPatrickK/GuideBook/wiki/LOG-Daten-aufzeichnen)
 6. [Drohnen flashen](https://github.com/pPatrickK/GuideBook/wiki/Drohne-flashen)
 7. [Drohnen starten/fliegen](https://github.com/pPatrickK/GuideBook/wiki/Drohne-starten-fliegen)
-8. [Spezifikationen der Drohnen](https://github.com/pPatrickK/GuideBook/wiki/Spezifikationen-der-Drohnen)
-9. [Git](https://github.com/pPatrickK/GuideBook/wiki/Git)
+8. [Drohnenshow](https://github.com/pPatrickK/GuideBook/wiki/Drohnenshow)
+9. [Spezifikationen der Drohnen](https://github.com/pPatrickK/GuideBook/wiki/Spezifikationen-der-Drohnen)
+10. [Git](https://github.com/pPatrickK/GuideBook/wiki/Git)
 
