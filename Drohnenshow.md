@@ -10,7 +10,9 @@ Danach auf dem PC noch VisualStudio öffnen und da (meist unter "Zuletzt verwend
 cd drone_gnn/examples
 ```
 Später wird in diesem Terminal (wenn der Server schon läuft) `python demo.py` ausgeführt.<br>
+
 5. Am linken PC wird - wie gewohnt - in den Ordner _/home/flw/Dokumente/crazyswarmShow/crazyswarm_ navigiert und dort werden drei Terminals geöffnet. Im linken Terminal `. setup.sh` ausführen und in den rechten beiden ´. jump_to_scripts.sh´ ausführen. Im ganz rechten Terminal wird dann mit `cd DroneCommander/mqtt_client_scripts/` in den mqtt Ordner navigiert, um in diesem später `. enter_the_matrix4_local.sh` auszuführen.<br>
 Im mittleren terminal wird dann der `python chooser_tilted.py` ausgeführt, um zunächst alle Drohnen mit "sysOff" schlafen zu legen und dann für den ersten Teil der Show die ersten vier Drohnen auszuwählen und dann mit "reboot" die vier ausgewählten Drohnen neu zu starten ***(!!!Wenn bei einer Drohne ein Timeout kommt, muss diese per Hand (also mit dem Schalter an der Drohne) neu gestartet werden!!!)***.<br>
+
 6. Nun wird der Server mit `. start_server_uncontrolled.sh` im linken Terminal auf dem linken Computer gestartet.<br>
 Auf dem mittleren Rechner wird nun `python demo.py` gestartet und auf dem rechten PC (Vicon PC) das Programm in Visual Studio.
