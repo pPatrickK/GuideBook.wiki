@@ -15,4 +15,11 @@ Später wird in diesem Terminal (wenn der Server schon läuft) `python demo.py` 
 Im mittleren terminal wird dann der `python chooser_tilted.py` ausgeführt, um zunächst alle Drohnen mit "sysOff" schlafen zu legen und dann für den ersten Teil der Show die ersten vier Drohnen auszuwählen und dann mit "reboot" die vier ausgewählten Drohnen neu zu starten ***(!!!Wenn bei einer Drohne ein Timeout kommt, muss diese per Hand (also mit dem Schalter an der Drohne) neu gestartet werden!!!)***.<br>
 
 6. Nun wird der Server mit `. start_server_uncontrolled.sh` im linken Terminal auf dem linken Computer gestartet.<br>
-Auf dem mittleren Rechner wird nun `python demo.py` gestartet und auf dem rechten PC (Vicon PC) das Programm in Visual Studio.
+Auf dem mittleren Rechner wird nun `python demo.py` gestartet und auf dem rechten PC (Vicon PC) das Programm in Visual Studio. Zu letzt wird für die erste Show dann noch `python demo.py` im mittleren Terminal auf dem linken PC ausgeführt. (Die Drohnen fliegen selbstständig ihre Show und dann zurück zur Startposition).<br>
+Danach den Server wieder anhalten und (nicht zwängsläufig) die beiden MQTT-Terminals auf dem mittleren und dem rechten PC.
+
+7. Für den zweiten Teil der Show zunächst alle Drohnen auswählen (und rebooten). Dann den Server wieder starten und auf dem mittleren Terminal auf dem linken PC `python mqtt_client.py` starten. Auf dem rechten Terminal des PCs dann `. enter_the_matrix4_local.sh` auszuführen.<br>
+Wenn die Drohnen dann zurück sollen, im mittleren Terminal des linken PCs, das Programm anhalten und in diesem `python hoverTable_4return.py` ausführen, damit die Drohnen zurück zur Startposition fliegen.
+
+
+FINITO
