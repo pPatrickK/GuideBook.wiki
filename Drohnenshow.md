@@ -1,7 +1,7 @@
 1. Das System kalibrieren
 2. Alle Drohnen richtig ausrichten und mit Akkus versehen
 3. Am Vicon PC auf den linken Bildschirm eine _3D Perspective_ ziehen (diese kann unter _Window > New floationg workspace_ ausgewählt werden). <br>
-Im unteren Bereich muss für die Drohnen _Quadcopters > All > Quadcopters_ ausgewählt sein, sodass die entsprechenden Objekte am linken Rand in Vicon unter "Subjects" ausgewählt werden können. Dort müssen cf1 - cf26 markierte werden, klt2 für die Kiste, die herumfährt.<br>
+Im unteren Bereich muss für die Drohnen _Quadcopters > All > Quadcopters_ ausgewählt sein, sodass die entsprechenden Objekte am linken Rand in Vicon unter "Subjects" ausgewählt werden können. Dort müssen cf1 - cf26 markierte werden, klt2 für die Kiste, die herumfährt und moroKopf.<br>
 Danach auf dem PC noch VisualStudio öffnen und da (meist unter "Zuletzt verwendet") _ClassicConsoleAll1.sln_ auswählen.
 4. Am mittleren PC ein Terminal in _/home/flw/Dokumente/matthias.fey.cuda_ öffnen und in diesem folgende Befehle ausführen:
 
@@ -10,4 +10,7 @@ Danach auf dem PC noch VisualStudio öffnen und da (meist unter "Zuletzt verwend
 cd drone_gnn/examples
 ```
 Später wird in diesem Terminal (wenn der Server schon läuft) `python demo.py` ausgeführt.
-
+5. Am linken PC wird - wie gewohnt - in den Ordner _/home/flw/Dokumente/crazyswarmShow/crazyswarm_ navigiert und dort werden drei Terminals geöffnet. Im linken Terminal `. setup.sh` ausführen und in den rechten beiden ´. jump_to_scripts.sh´ ausführen. Im ganz rechten Terminal wird dann mit `cd DroneCommander/mqtt_client_scripts/` in den mqtt Ordner navigiert, um in diesem später `. enter_the_matrix4_local.sh` auszuführen.<br>
+Im mittleren terminal wird dann der `python chooser_tilted.py` ausgeführt, um zunächst alle Drohnen mit "sysOff" schlafen zu legen und dann für den ersten Teil der Show die ersten vier Drohnen auszuwählen und dann mit "reboot" die vier ausgewählten Drohnen neu zu starten ***(!!!Wenn bei einer Drohne ein Timeout kommt, muss diese per Hand (also mit dem Schalter an der Drohne) neu gestartet werden!!!)***.
+6. Nun wird der Server mit `. start_server_uncontrolled.sh` im linken Terminal auf dem linken Computer gestartet.<br>
+Auf dem mittleren Rechner wird nun `python demo.py` gestartet und auf dem rechten PC (Vicon PC) das Programm in Visual Studio.
