@@ -29,4 +29,4 @@ dann ein Terminal in dem Ordner öffnen
 python3 analyze_log_data.py -f <Name des Log-files>
 ```
 bsp python3 analyze_log_data.py -f log06
-im Terminal wird gefragt plot ...? (alle Gruppen, die man plotten möchte mit [Y] bestätigen oder einfach alle Gruppen mit [Y] bestätigen)
+im Terminal wird gefragt plot ...? (alle Gruppen, die man plotten möchte mit <Y>bestätigen oder einfach alle Gruppen mit <Y> bestätigen)
