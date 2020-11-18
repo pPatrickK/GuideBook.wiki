@@ -12,3 +12,11 @@ Das geht wie folgt:
 Zusätzlich muss noch der `vicon_sdk` Ordner vom Desktop in folgenden Pfad kopiert werden:
 `~/crazyswarm/row_ws/src/externalDependencies/libmotioncapture/externalDependencies`
 <br>***Wichtig: `. build.sh` kompiliert den Code und muss daher immer ausgeführt werden, wenn in einem C-file etwas geändert wurde.***
+
+Um den Stand für die neuen BLDC Drohnen auszuchecken am besten wie folgt vorgehen:
+1. git clone https://github.com/pPatrickK/crazyswarm
+   cd crazyswarm
+2. git checkout bldc_drone
+3. ./build.sh
+
+Vicon SDK ist dort als Submodul hinterlegt und muss nicht mehr von Hand eingefügt werden.
