@@ -14,7 +14,7 @@ Zusätzlich muss noch der `vicon_sdk` Ordner vom Desktop in folgenden Pfad kopie
 <br>***Wichtig: `. build.sh` kompiliert den Code und muss daher immer ausgeführt werden, wenn in einem C-file etwas geändert wurde.***
 
 Um den Stand für die neuen BLDC Drohnen auszuchecken am besten wie folgt vorgehen:
-1. git clone https://github.com/pPatrickK/crazyswarm
+1. git clone https://github.com/pPatrickK/crazyswarm       
    cd crazyswarm
 2. git checkout bldc_drone
 3. ./build.sh
