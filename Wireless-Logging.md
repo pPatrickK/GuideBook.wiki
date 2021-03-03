@@ -22,12 +22,12 @@ Daten werden unter `ros_ws/src/cf_logging/data` gespeichert. Dabei wird für jed
 Bei jedem Neustart der Drohne wird eine neue Log Datei angelegt.  
 
 
-**_Info:_** Wenn Crazyflie Server mit einer Fehlermeldung der Art  
+**_Info:_** Wenn Crazyflie Server mit einer Fehlermeldung der Art:  
 ```
 [log_data-6] process has died [pid 17089, exit code 1, cmd /home/flw/Dokumente/Crazyswarm_Master/crazyswarm/ros_ws/src/cf_logging/scripts/log_data.py __name:=log_data __log:=/home/flw/.ros/log/b9928ce4-7c15-11eb-acb3-509a4c5316eb/log_data-6.log].
 log file: /home/flw/.ros/log/b9928ce4-7c15-11eb-acb3-509a4c5316eb/log_data-6*.log
 ```  
-abstürzt, liegt eine alte Version des log_data.py Scripts vor. Dann muss folgende Zeile umgeändert werden.  
+abstürzt, liegt eine alte Version des log_data.py Scripts vor. Dann muss folgende Zeile umgeändert werden:  
 `allCFs = yaml.load(stream, yaml.FullLoader)`   
 zu   
 `allCFs = yaml.load(stream)`
