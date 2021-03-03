@@ -1,6 +1,7 @@
 # Wireless Logging
 
 Genutzt wird das cf_logging ROS package. Ermöglicht die Speicherung von speziellen Log Variablen in CSV Dateien.
+Gefunden wird es unter dem Pfad `crazyswarm/ros_ws/src/cf_logging` im Crazyswarm Projekt.
 
 ## Nutzung
 Folgende Zeilen in `ros_ws/src/crazyswarm/launch/hover_swarm.launch` auskommentieren/hinzufügen:
